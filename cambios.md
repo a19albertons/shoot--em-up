@@ -1,5 +1,5 @@
 # Notas de desarrollo
-Shoot em up versión 1.2.8 esta disponible
+Shoot em up versión 1.2.9 esta disponible
 
 ## Lanzamiento de mantenimiento de la aplicación contiene:
 - Se corrigen errores menores
